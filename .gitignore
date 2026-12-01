@@ -1,0 +1,48 @@
+# Environment
+.env
+
+# Results (see Zenodo: https://zenodo.org/records/19859697)
+results/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Unsloth compiled cache
+unsloth_compiled_cache/
+
+# Model / embedding caches
+embs/
+*.pt
+
+# Logs
+*.log
+api_logs/
+
+# Build artifacts
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+*.ipynb
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary
+tmp/
+*.tmp
+
+# Built datasets (index files are tracked; data/*/dataset.json is not)
+data/*/dataset.json
